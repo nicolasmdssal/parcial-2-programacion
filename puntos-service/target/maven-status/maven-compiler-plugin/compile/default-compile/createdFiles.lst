@@ -1,1 +1,9 @@
+com\tuempresa\puntos\controller\PuntoPrestamoController.class
+com\tuempresa\puntos\mapper\PuntoPrestamoMapperImpl.class
+com\tuempresa\puntos\model\PuntoPrestamo.class
 com\tuempresa\puntos\PuntosServiceApplication.class
+com\tuempresa\puntos\service\impl\PuntoPrestamoServiceImpl.class
+com\tuempresa\puntos\service\PuntoPrestamoService.class
+com\tuempresa\puntos\mapper\PuntoPrestamoMapper.class
+com\tuempresa\puntos\dto\PuntoPrestamoDTO.class
+com\tuempresa\puntos\repository\PuntoPrestamoRepository.class

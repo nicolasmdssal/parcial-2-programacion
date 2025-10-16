@@ -1,1 +1,9 @@
+com\tuempresa\bicicletas\dto\BicicletaDTO.class
+com\tuempresa\bicicletas\service\BicicletaService.class
 com\tuempresa\bicicletas\BicicletasServiceApplication.class
+com\tuempresa\bicicletas\controller\BicicletaController.class
+com\tuempresa\bicicletas\mapper\BicicletaMapperImpl.class
+com\tuempresa\bicicletas\service\impl\BicicletaServiceImpl.class
+com\tuempresa\bicicletas\model\Bicicleta.class
+com\tuempresa\bicicletas\repository\BicicletaRepository.class
+com\tuempresa\bicicletas\mapper\BicicletaMapper.class

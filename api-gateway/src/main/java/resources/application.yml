@@ -1,0 +1,31 @@
+server:
+  port: 8050
+
+spring:
+  application:
+    name: api-gateway
+
+  cloud:
+    gateway:
+      routes:
+        # Ruta para bicicletas-service
+        - id: bicicletas-service
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/bicicletas/**
+          filters:
+            - StripPrefix=1
+
+        # Ruta para puntos-service (ejemplo futuro)
+        - id: puntos-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/puntos/**
+          filters:
+            - StripPrefix=1
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
