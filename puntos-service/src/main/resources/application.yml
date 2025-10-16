@@ -1,0 +1,19 @@
+server:
+  port: 8042
+
+spring:
+  application:
+    name: puntos-service
+
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/puntosdb
+    username: postgres
+    password: 1234
+
+  main:
+    web-application-type: reactive
+
+logging:
+  level:
+    org.springframework.r2dbc: DEBUG
+    org.springframework.web: INFO

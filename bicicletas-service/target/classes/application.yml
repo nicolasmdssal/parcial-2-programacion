@@ -1,0 +1,23 @@
+server:
+  port: 8031
+
+spring:
+  application:
+    name: bicicletas-service
+
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/bicicletasdb
+    username: postgres
+    password: 1234
+
+  sql:
+    init:
+      mode: always # opcional, para ejecutar schema.sql si lo tienes
+
+  main:
+    web-application-type: reactive
+
+logging:
+  level:
+    org.springframework.r2dbc: DEBUG
+    org.springframework.web: INFO
